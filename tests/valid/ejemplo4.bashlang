@@ -1,0 +1,13 @@
+# Programa 4: Funciones
+function saludar(nombre) {
+    echo "Holaa, " + nombre
+    return 0
+}
+
+function sumar(a, b) {
+    return a + b
+}
+
+saludar("Mundo")
+var resultado = sumar(5, 3)
+echo "5 + 3 = " + resultado

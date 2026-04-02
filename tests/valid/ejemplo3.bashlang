@@ -1,0 +1,6 @@
+# Programa 3: Ciclo for estilo bash
+for i in 1..10 do
+    echo "Número: " + i
+done
+
+echo "Listo!"

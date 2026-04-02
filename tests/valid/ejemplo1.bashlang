@@ -1,0 +1,10 @@
+var nombre = "Marcos"
+var edad = 25
+
+if edad >= 18 then {
+    echo "Hola, " + nombre
+    echo "Eres mayor de edad"
+} else {
+    echo "Eres menor de edad"
+}
+fi
